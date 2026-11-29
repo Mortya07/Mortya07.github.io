@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 540" role="img" aria-labelledby="title desc">
+<title id="title">Checking the AI with SUMIF</title>
+<desc id="desc">GEN1203 Week 11.2 | Part 3 | Alizhan Samat. Formula: =SUMIF(C2:C11,&quot;Almaty&quot;,D2:D11). The KZT 320,000 return is included.</desc>
+<rect width="1040" height="540" fill="#ffffff"/>
+<rect x="0" y="0" width="9" height="100%" fill="#9475ff"/>
+<g font-family="Arial, sans-serif" fill="#172136">
+<text x="52" y="66" font-size="32" font-weight="700">Checking the AI with SUMIF</text>
+<text x="52" y="106" font-size="19" fill="#59657b">GEN1203 Week 11.2 | Part 3 | Alizhan Samat</text>
+<text x="52" y="145" font-size="17" fill="#59657b">Formula: =SUMIF(C2:C11,&quot;Almaty&quot;,D2:D11). The KZT 320,000 return is included.</text>
+<rect x="48" y="180" width="944" height="61" rx="6" fill="#ece6ff"/>
+<text x="72" y="219" text-anchor="start" font-size="21" font-weight="700">City</text>
+<text x="650" y="219" text-anchor="end" font-size="21" font-weight="700">AI total (KZT)</text>
+<text x="964" y="219" text-anchor="end" font-size="21" font-weight="700">SUMIF check (KZT)</text>
+<rect x="48" y="241" width="944" height="61" fill="#f8f9fc"/>
+<text x="72" y="280" text-anchor="start" font-size="24" font-weight="400">Almaty</text>
+<text x="650" y="280" text-anchor="end" font-size="24" font-weight="400">5,755,000</text>
+<text x="964" y="280" text-anchor="end" font-size="24" font-weight="400">5,755,000</text>
+<rect x="48" y="302" width="944" height="61" fill="#ffffff"/>
+<text x="72" y="341" text-anchor="start" font-size="24" font-weight="400">Astana</text>
+<text x="650" y="341" text-anchor="end" font-size="24" font-weight="400">2,635,000</text>
+<text x="964" y="341" text-anchor="end" font-size="24" font-weight="400">2,635,000</text>
+<rect x="48" y="363" width="944" height="61" fill="#f8f9fc"/>
+<text x="72" y="402" text-anchor="start" font-size="24" font-weight="400">Shymkent</text>
+<text x="650" y="402" text-anchor="end" font-size="24" font-weight="400">1,780,000</text>
+<text x="964" y="402" text-anchor="end" font-size="24" font-weight="400">1,780,000</text>
+<text x="52" y="500" font-size="17" fill="#59657b">Results reproduced from the completed Week 11.2 classwork. Practice data.</text></g></svg>

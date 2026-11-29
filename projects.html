@@ -3,29 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects | Alizhan Samat</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Two pieces of Alizhan Samat's GEN1203 course work: Q3 sales analysis and a SUMIF check of AI results.">
+  <title>Alizhan Samat | Projects</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <nav aria-label="Main menu">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html" aria-current="page">Projects</a>
-    </nav>
-    <header>
-      <h1>Projects</h1>
-    </header>
-    <section aria-labelledby="assignment-heading">
-      <h2 id="assignment-heading">Assignment 2 · Revenue by city</h2>
-      <img src="chart1.png" alt="Assignment 2 table of Q3 revenue by city in KZT for Tulpar Electronics">
-      <p>The goal was to find how much revenue Tulpar Electronics earned in each city in Q3. The Excel analysis removed duplicate orders, subtracted returns, and grouped net revenue by city. Almaty had the highest revenue at 44,954,500 KZT, out of 92,847,000 KZT overall.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html">Alizhan Samat</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="page-intro" aria-labelledby="projects-title">
+      <p class="eyebrow">GEN1203 · Course work</p>
+      <h1 id="projects-title">Working with data<br>and checking AI.</h1>
+      <p class="lead">Two pieces of my work from Business Computer and AI Applications.</p>
     </section>
-    <section aria-labelledby="price-heading">
-      <h2 id="price-heading">Week 11 · Laptop price in Excel</h2>
-      <img src="chart2.png" alt="Week 11 Excel table showing a 12% discount, 12% VAT, and a final laptop price of 314,406.40 KZT">
-      <p>The task was to find the final price of a 319,000 KZT laptop after a 12% discount and 12% VAT. The Excel formula applies the discount first and then adds VAT to the discounted price. The result was 314,406.40 KZT.</p>
-    </section>
+    <article class="project" aria-labelledby="q3-title">
+      <div class="project-heading">
+        <p class="eyebrow">01 · Assignment 2</p>
+        <h2 id="q3-title">Q3 sales analysis</h2>
+      </div>
+      <p class="project-copy">The question was how much Q3 revenue came from each city in the Tulpar Electronics practice dataset. In this AI-assisted Excel assignment, I used lookups and summary formulas to compare sales after removing duplicate orders and keeping returns. Total net revenue was KZT 92,847,000, and Almaty had the largest city total at KZT 44,954,500.</p>
+      <figure>
+        <a class="project-image-link" href="assets/q3-city-revenue.svg" aria-label="Open the Q3 city revenue table at full size">
+          <img src="assets/q3-city-revenue.svg" alt="Q3 net revenue by city: Almaty 44,954,500; Astana 28,219,400; Shymkent 13,933,000; Aktau 3,789,600; Aral 993,500; unknown city 957,000. Total 92,847,000 KZT.">
+        </a>
+        <figcaption>Assignment 2 · Check sheet · city summary</figcaption>
+      </figure>
+    </article>
+    <article class="project" aria-labelledby="sumif-title">
+      <div class="project-heading">
+        <p class="eyebrow">02 · Week 11.2 classwork</p>
+        <h2 id="sumif-title">Checking AI with SUMIF</h2>
+      </div>
+      <p class="project-copy">The question was whether the AI could calculate the correct sales totals for each city in the classwork dataset. My completed classwork compared the AI results with an Excel SUMIF check, including a KZT 320,000 return. The results matched: Almaty KZT 5,755,000, Astana KZT 2,635,000 and Shymkent KZT 1,780,000.</p>
+      <figure>
+        <a class="project-image-link" href="assets/sumif-check.svg" aria-label="Open the SUMIF comparison table at full size">
+          <img src="assets/sumif-check.svg" alt="AI and Excel SUMIF city totals match: Almaty 5,755,000 KZT, Astana 2,635,000 KZT and Shymkent 1,780,000 KZT, including a 320,000 KZT return.">
+        </a>
+        <figcaption>Week 11.2 · Part 3 · city totals</figcaption>
+      </figure>
+    </article>
   </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Alizhan Samat · KIMEP University</p>
+      <p><a href="mailto:alizhan.samat@kimep.kz">alizhan.samat@kimep.kz</a></p>
+    </div>
+  </footer>
 </body>
 </html>

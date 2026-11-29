@@ -3,21 +3,49 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Alizhan Samat</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Alizhan Samat, a KIMEP University student interested in technology, generative AI and business.">
+  <title>Alizhan Samat | Home</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <nav aria-label="Main menu">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-    </nav>
-    <header>
-      <div class="eyebrow">Student · KIMEP University</div>
-      <h1>Alizhan Samat</h1>
-      <p>Hi! I am a KIMEP student who likes technology, business, and learning new things.</p>
-    </header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html">Alizhan Samat</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="home-grid">
+      <section aria-labelledby="home-title">
+        <p class="eyebrow">Student · KIMEP University</p>
+        <h1 id="home-title" class="home-title">Alizhan Samat.</h1>
+        <p class="lead">I am a KIMEP student interested in technology, generative AI and business.</p>
+        <p class="lead">This website brings together a little about me and two pieces of my work from Business Computer and AI Applications.</p>
+        <div class="home-links">
+          <a class="button" href="projects.html">View my course work</a>
+          <a href="about.html">More about me</a>
+        </div>
+      </section>
+      <aside class="learning-note" aria-labelledby="learning-title">
+        <p id="learning-title" class="eyebrow">What I am exploring</p>
+        <ul>
+          <li>HTML and web basics</li>
+          <li>Generative AI</li>
+          <li>Business ideas</li>
+        </ul>
+      </aside>
+    </div>
   </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Alizhan Samat · KIMEP University</p>
+      <p><a href="mailto:alizhan.samat@kimep.kz">alizhan.samat@kimep.kz</a></p>
+    </div>
+  </footer>
 </body>
 </html>
